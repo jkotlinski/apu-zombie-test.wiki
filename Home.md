@@ -2,5 +2,8 @@
 
 Model No. (from device back) | CPU [(from which.gb)](https://github.com/mattcurrie/which.gb) | Pass/Fail | Test Version | Reported By | Comments
 ---|---|---|---|----|---
-DMG-CPU-07 | DMG CPU A/B/C | Pass | 0.3 | defensem3ch | 
+DMG-01 | DMG CPU A/B/C | Pass | 0.4 | defensem3ch | 
+CGB-001 | CPU CGB C | Pass | 0.4 | defensem3ch | 
+AGB-001 | CPU AGB 0/A/A E | Pass | 0.4 | defensem3ch | 
+AGS-101 | CPU AGB B/B E | Pass | 0.4 | defensem3ch | 
 ... | ... | ... | ... | ... | ...
