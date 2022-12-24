@@ -11,4 +11,5 @@ SNS-027 | SGB-CPU 01 | Pass | 0.4 | defensem3ch |
 SHVC-042 | CPU SGB2 | Pass | 0.4 | defensem3ch | 
 SameBoy 0.15.8 | CPU CGB E | Pass | 0.4 | johan |
 BGB 1.5.9 | DMG CPU A/B/C | Pass | 0.4 | johan |
+Gambatte r571 | CPU CGB D | Fail | 0.4 | johan |
 ... | ... | ... | ... | ... | ...
