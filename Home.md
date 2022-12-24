@@ -23,4 +23,4 @@ BGB 1.5.9 | DMG, CGB | Pass | 0.4 | johan
 Gambatte r571 | CGB | Fail | 0.4 | johan
 Emulicious 2022-11-30 | DMG | Fail | 0.4 | johan
 Beaten Dying Moon 2022-05-01 | CGB | Fail | 0.5 | johan
-VisualBoyAdvance-M v2.1.5 | CGB | Fail | 0.5 | johan
+VisualBoyAdvance-M 2.1.5 | CGB | Fail | 0.5 | johan
