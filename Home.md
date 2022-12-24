@@ -16,7 +16,7 @@ SHVC-042 | CPU SGB2 | Pass | 0.4 | defensem3ch
 
 Name + Version | System(s) Tested | Pass/Fail | Test Version | Reported By
 ---|---|---|---|---
-SameBoy 0.15.8 | CGB E | Pass | 0.4 | johan
+SameBoy 0.15.8 | DMG, CGB E | Pass | 0.4 | johan
 BGB 1.5.9 | DMG | Pass | 0.4 | johan
 Gambatte r571 | CGB | Fail | 0.4 | johan
 Emulicious 2022-11-30 | DMG | Fail | 0.4 | johan
