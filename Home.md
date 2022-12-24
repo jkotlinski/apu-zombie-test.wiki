@@ -11,6 +11,7 @@ AGS-001 | CPU AGB B/B E | Pass | 0.4 | defensem3ch
 AGS-101 | CPU AGB B/B E | Pass | 0.4 | defensem3ch
 SNS-027 | SGB-CPU 01 | Pass | 0.4 | defensem3ch
 SHVC-042 | CPU SGB2 | Pass | 0.4 | defensem3ch
+DOL-017 | CPU AGB 0/A/A E | Pass | 0.4 | defensem3ch
 
 ## Emulators
 
