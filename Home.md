@@ -12,7 +12,7 @@ AGS-101 | CPU AGB B/B E | Pass | 0.5 | defensem3ch
 SNS-027 | SGB-CPU 01 | Pass | 0.5 | defensem3ch
 SHVC-042 | CPU SGB2 | Pass | 0.5 | defensem3ch
 DOL-017 | CPU AGB 0/A/A E | Pass | 0.5 | defensem3ch
-DMG-01 "play it loud" | DMG CPU A/B/C | Pass | 0.5 | Andy Goth
+DMG-01 "Play It Loud" | DMG CPU A/B/C | Pass | 0.5 | Andy Goth
 
 ## Emulators
 
