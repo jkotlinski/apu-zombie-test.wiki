@@ -25,3 +25,4 @@ Emulicious 2022-11-30 | DMG | Fail | 0.4 | johan
 Beaten Dying Moon 2022-05-01 | CGB | Fail | 0.5 | johan
 VisualBoyAdvance-M 2.1.5 | CGB | Fail | 0.5 | johan
 mGBA 0.10.0 | CGB | Fail | 0.5 | johan
+binjgb 0.1.11 | CGB | Fail | 0.5 | johan
