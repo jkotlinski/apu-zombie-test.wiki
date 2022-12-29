@@ -13,7 +13,7 @@ SNS-027 | SGB-CPU 01 | Pass | 0.5 | defensem3ch
 SHVC-042 | CPU SGB2 | Pass | 0.5 | defensem3ch
 DOL-017 | CPU AGB 0/A/A E | Pass | 0.5 | defensem3ch
 DMG-01 "Play It Loud" | DMG CPU A/B/C | Pass | 0.5 | Andy Goth
-? | CPU AGB B E (sic) | Pass | 0.5 | Daria Leanne
+? | CPU AGB B E | Pass | 0.5 | Daria Leanne
 ? | CGB CPU D | Pass | 0.5 | Daria Leanne
 ? | DMG CPU B (sic) | Pass | 0.5 | Daria Leanne
 ? | DMG CPU A/B/C | Pass | 0.5 | Daria Leanne
