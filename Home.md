@@ -2,7 +2,7 @@
 
 ## Official Nintendo Hardware
 
-Model No. (from device back) | CPU [(from which.gb)](https://github.com/mattcurrie/which.gb) | Pass/Fail | Test Version | Reported By
+Model No. (from device back) | CPU [(from which.gb or visual inspection)](https://github.com/mattcurrie/which.gb) | Pass/Fail | Test Version | Reported By
 ---|---|---|---|---
 DMG-01 | DMG CPU A/B/C | Pass | 0.5 | defensem3ch
 CGB-001 | CPU CGB C | Pass | 0.5 | defensem3ch
@@ -15,7 +15,7 @@ DOL-017 | CPU AGB 0/A/A E | Pass | 0.5 | defensem3ch
 DMG-01 "Play It Loud" | DMG CPU A/B/C | Pass | 0.5 | Andy Goth
 ? | CPU AGB B E | Pass | 0.5 | Daria Leanne
 ? | CGB CPU D | Pass | 0.5 | Daria Leanne
-? | DMG CPU B (?) | Pass | 0.5 | Daria Leanne
+? | DMG CPU B | Pass | 0.5 | Daria Leanne
 ? | DMG CPU A/B/C | Pass | 0.5 | Daria Leanne
 
 ## Emulators
