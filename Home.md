@@ -2,7 +2,7 @@
 
 ## Official Nintendo Hardware
 
-Model No. (from device back) | CPU [(from which.gb or visual inspection)](https://github.com/mattcurrie/which.gb) | Pass/Fail | Test Version | Reported By
+Model No. (from device back) | CPU (from [which.gb](https://github.com/mattcurrie/which.gb) or visual inspection) | Pass/Fail | Test Version | Reported By
 ---|---|---|---|---
 DMG-01 | DMG CPU A/B/C | Pass | 0.5 | defensem3ch
 CGB-001 | CPU CGB C | Pass | 0.5 | defensem3ch
