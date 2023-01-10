@@ -17,7 +17,7 @@ DMG-01 "Play It Loud" | DMG CPU A/B/C | Pass | 0.5 | Andy Goth
 ? | CGB CPU D | Pass | 0.5 | Daria Leanne
 ? | DMG CPU B | Pass | 0.5 | Daria Leanne
 ? | DMG CPU A/B/C | Pass | 0.5 | Daria Leanne
-DMG-01 (green) | DMG CPU A/B/C | Pass | 0.5 | johan
+DMG-01 (green) | DMG CPU A/B/C | Pass | 0.6 | johan
 DMG-01 (grey) | DMG CPU A/B/C | Pass | 0.5 | johan
 
 ## Emulators
