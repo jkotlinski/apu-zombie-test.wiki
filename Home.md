@@ -24,7 +24,7 @@ DMG-01 (grey) | DMG CPU A/B/C | Pass | 0.5 | johan
 
 Name + Version | System(s) Tested | Pass/Fail | Test Version | Reported By
 ---|---|---|---|---
-Emulicious 2023-05-31 | DMG | Pass | 0.5 | DEFENSE MECHANISM
+Emulicious 2023-05-31 | DMG, CGB | Pass | 0.5 | DEFENSE MECHANISM
 SameBoy 0.15.8 | DMG, CGB E | Pass | 0.5 | johan
 BGB 1.5.9 | DMG, CGB | Pass | 0.4 | johan
 Gambatte r571 | CGB | Fail | 0.4 | johan
